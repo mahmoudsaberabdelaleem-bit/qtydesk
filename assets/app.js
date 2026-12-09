@@ -141,7 +141,7 @@
       cf.addEventListener("submit", function (ev) {
         ev.preventDefault();
         document.getElementById("formNote").textContent =
-          "This form is not connected yet. Please email the address on your receipt and it will be answered.";
+          "The form is not monitored yet. Email mahmoudsaberabdelaleem@gmail.com and it will be answered.";
       });
     }
   }
