@@ -2,7 +2,7 @@ window.QTYDESK = {
  "items": {
   "boq-audit": {
    "name": "BOQ Audit Workbook",
-   "price": 29,
+   "price": 19,
    "kind": "product",
    "files": [
     "BOQ_Audit_Workbook_SAMPLE.xlsx",
@@ -11,7 +11,7 @@ window.QTYDESK = {
   },
   "scope-checklist": {
    "name": "Scope and Exclusions Checklist",
-   "price": 19,
+   "price": 9,
    "kind": "product",
    "files": [
     "Scope_Checklist_SAMPLE.xlsx",
@@ -20,25 +20,16 @@ window.QTYDESK = {
   },
   "takeoff": {
    "name": "Takeoff Sheet",
-   "price": 24,
+   "price": 14,
    "kind": "product",
    "files": [
     "Takeoff_Sheet_SAMPLE.xlsx",
     "Takeoff_Sheet_BLANK.xlsx"
    ]
   },
-  "ipc": {
-   "name": "IPC / Progress Payment Workbook",
-   "price": 24,
-   "kind": "product",
-   "files": [
-    "IPC_Workbook_SAMPLE.xlsx",
-    "IPC_Workbook_BLANK.xlsx"
-   ]
-  },
   "variation-register": {
    "name": "Variation and Notice Register",
-   "price": 29,
+   "price": 14,
    "kind": "product",
    "files": [
     "Variation_Notice_Register_SAMPLE.xlsx",
@@ -47,7 +38,7 @@ window.QTYDESK = {
   },
   "submittal-register": {
    "name": "Submittal Register",
-   "price": 19,
+   "price": 9,
    "kind": "product",
    "files": [
     "Submittal_Register_SAMPLE.xlsx",
@@ -56,7 +47,7 @@ window.QTYDESK = {
   },
   "toolkit": {
    "name": "Complete Toolkit",
-   "price": 79,
+   "price": 39,
    "kind": "product",
    "files": [
     "BOQ_Audit_Workbook_BLANK.xlsx",
@@ -88,13 +79,6 @@ window.QTYDESK = {
   }
  },
  "offers": [
-  {
-   "code": "LAUNCH",
-   "item": "toolkit",
-   "price": 59,
-   "label": "Launch price",
-   "valid_until": "2027-01-15"
-  },
   {
    "code": "FIRSTAUDIT",
    "item": "bid-check",
